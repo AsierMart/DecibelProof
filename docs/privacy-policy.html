@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecibelProof — Privacy Policy</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1b2430; background: #f8fafc; }
+    h1, h2 { color: #0b101b; }
+    .badge { display: inline-block; background: #00c4a7; color: #052e27; font-weight: 700; padding: 4px 10px; border-radius: 6px; font-size: 0.85rem; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <span class="badge">100% OFFLINE · ZERO TELEMETRY · NO ADS</span>
+  <h1>Privacy Policy — DecibelProof</h1>
+  <p><strong>Effective date:</strong> December 2026<br />
+     <strong>Package ID:</strong> <code>com.asiermart.decibelproof</code></p>
+
+  <div class="card">
+    <h2>1. Zero Data Collection &amp; Offline Architecture</h2>
+    <p>DecibelProof is designed from the ground up as a <strong>100% offline</strong> sound level meter and noise incident logger. The application explicitly strips the Android <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions from its manifest. We do not operate servers, we do not collect analytics or crash reports, and we do not integrate advertising SDKs.</p>
+
+    <h2>2. Microphone &amp; Audio Recordings</h2>
+    <p>DecibelProof requests the <code>RECORD_AUDIO</code> permission solely to:</p>
+    <ul>
+      <li>Measure real-time acoustic sound pressure levels (dBA / dBC, Leq, Lmax, Lmin) locally on your device.</li>
+      <li>Maintain a volatile 5-second circular pre-roll buffer in RAM during active monitoring or Night Watch mode.</li>
+      <li>Record audio evidence clips (<code>.aac</code> ADTS) strictly to your device's private internal storage when you manually log an incident or when Night Watch detects sound exceeding your configured threshold.</li>
+    </ul>
+    <p>Audio never leaves your device unless you explicitly choose to share an exported PDF, CSV, or ZIP bundle using Android's system share sheet.</p>
+
+    <h2>3. Notifications, Wake Lock &amp; Battery Optimization</h2>
+    <p>When Night Watch mode is active, DecibelProof runs a visible Android Foreground Service (<code>microphone</code>) with a partial wake lock so overnight noise monitoring continues reliably while the screen is off.</p>
+
+    <h2>4. In-App Purchases &amp; Subscriptions</h2>
+    <p>Optional Pro upgrades (weekly subscription, annual subscription, or one-time lifetime unlock) are processed exclusively by Google Play Billing through local IPC with the Google Play Store app. We never see or store your payment credentials.</p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>All incident logs, calibration profiles, and audio clips reside exclusively on your device. You may delete individual incidents at any time inside the app, or remove all data by uninstalling DecibelProof.</p>
+
+    <h2>6. Informational Disclaimer</h2>
+    <p>Smartphone microphones vary across hardware models. DecibelProof provides a calibration assistant for improved accuracy, but measurements and PDF reports are intended for personal documentation and orientation rather than replacing a certified Class 1 / Class 2 laboratory sound level meter.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have questions about this Privacy Policy, please contact the developer via the support email listed on the DecibelProof Google Play Store listing.</p>
+  </div>
+</body>
+</html>

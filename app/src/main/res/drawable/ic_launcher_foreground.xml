@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer acoustic gauge arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5C3"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M30,72 A30,30 0 1,1 78,72" />
+    <!-- Inner warning arc segment -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF4D6A"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:pathData="M73,32 A30,30 0 0,1 78,72" />
+    <!-- Sound bars inside gauge -->
+    <path
+        android:fillColor="#E2ECF8"
+        android:pathData="M40,52h5v16h-5z" />
+    <path
+        android:fillColor="#00E5C3"
+        android:pathData="M48,42h5v26h-5z" />
+    <path
+        android:fillColor="#FFB020"
+        android:pathData="M56,47h5v21h-5z" />
+    <path
+        android:fillColor="#FF4D6A"
+        android:pathData="M64,37h5v31h-5z" />
+    <!-- Verification checkmark badge dot -->
+    <path
+        android:fillColor="#00E5C3"
+        android:pathData="M54,78 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>
