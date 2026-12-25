@@ -15,10 +15,10 @@ Create these exact products in **Google Play Console → Monetize → Products**
 
 - Upload Keystore generated at `upload-keystore.jks` (gitignored, credentials stored locally in `keystore.properties`).
 - **Upload Key SHA-256:** `CD:E7:C7:E5:17:23:C1:0C:D0:19:0C:7D:4B:8D:96:F2:AD:EC:14:3D:14:8D:A3:2E:22:20:E9:D8:85:50:95:D9`
-- After creating the app in Play Console and uploading your first signed `app-release.aab`:
-  1. Copy the **Base64 RSA Licensing Public Key** from *Monetize → Monetization setup → Licensing* into `PlayPurchaseVerifier.PLAY_BILLING_PUBLIC_KEY_BASE64`.
-  2. Copy the **App Signing Key Certificate SHA-256** (64 lowercase hex chars, no colons) from *Setup → App signing* into `AppIntegrityVerifier.EXPECTED_RELEASE_CERT_SHA256`.
-  3. Host `docs/privacy-policy.html` on GitHub Pages / your site and paste its URL into *App content → Privacy policy*.
+- **Play App Signing SHA-256 (pinned in `AppIntegrityVerifier.kt`):** `9E:A8:F0:A2:D2:03:5E:1F:E6:7A:B6:D0:C4:F1:23:E2:F1:43:2B:5B:78:BC:E0:EB:31:F4:91:66:C5:DA:97:F0`
+- **Play RSA Licensing Public Key:** Pinned in `PlayPurchaseVerifier.kt`
+- **Play Console Billing Products:** `decibelproof_pro` (`weekly` 4,99 €, `annual` 29,99 € + `annual-3day-trial`) & `decibelproof_pro_lifetime` (`39,99 €`) — **Active**!
+- **Remaining:** Host `docs/privacy-policy.html` (e.g. GitHub Pages) and paste its URL into *App content → Privacy policy*, and upload the icons/screenshots from `docs/store-assets/` into Main store listing.
 
 ---
 

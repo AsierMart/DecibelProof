@@ -16,7 +16,8 @@ object AppIntegrityVerifier {
     /**
      * Paste lowercase 64-char hex SHA-256 fingerprint (no colons) from Play Console -> App signing.
      */
-    const val EXPECTED_RELEASE_CERT_SHA256: String = ""
+    const val EXPECTED_RELEASE_CERT_SHA256: String =
+        "9ea8f0a2d2035e1fe67ab6d0c4f123e2f1432b5b78bce0eb31f49166c5da97f0"
 
     private const val PLAY_STORE_INSTALLER = "com.android.vending"
 

@@ -16,7 +16,8 @@ object PlayPurchaseVerifier {
      * Paste your Base64 RSA public key from:
      * Google Play Console -> DecibelProof -> Monetize -> Monetization setup -> Licensing.
      */
-    const val PLAY_BILLING_PUBLIC_KEY_BASE64: String = ""
+    const val PLAY_BILLING_PUBLIC_KEY_BASE64: String =
+        "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0GJwIpRQNHmzhv493X39sPaKf6MBzP4ehF37z2S4dn271oIW7GPnV9EqxZkljfvkB7p8y6XDpwRkbAmRc1OxApOMRqUlOFBYaprFENl6bpTiFY3105t+29fg3z98RVs7Lp4855tJr9KoNAiVPTeVTEkaSdpY03FnDy9DE/LheXKeVRDwgQPUr/TVWSYdOB2hGlEpjDfVrF7chdpv/mgUpQn/PYKKVZ6ePdJSsHenqnWNuveO92JY7cwouZ3pGLXlnzHskVmpUawIIbRb2soyqr2NCns6KmzI7cAB2mp9mGChS43PWgGUPXT7tdkaENZo5AFQ+LMEoHRUG3BfK4k66wIDAQAB"
 
     private const val SEAL_DOMAIN = "DecibelProofProSealV1"
 

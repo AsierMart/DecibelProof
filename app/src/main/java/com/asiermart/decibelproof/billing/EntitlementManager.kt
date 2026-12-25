@@ -99,9 +99,15 @@ class EntitlementManager(context: Context) : PurchasesUpdatedListener {
         val productParams = when (plan) {
             ProPlanOption.LIFETIME -> {
                 val details = cachedLifetimeDetails ?: return false
-                BillingFlowParams.ProductDetailsParams.newBuilder()
+                val builder = BillingFlowParams.ProductDetailsParams.newBuilder()
                     .setProductDetails(details)
-                    .build()
+                val otpOfferToken = details.oneTimePurchaseOfferDetailsList
+                    ?.firstOrNull()
+                    ?.offerToken
+                if (!otpOfferToken.isNullOrBlank()) {
+                    builder.setOfferToken(otpOfferToken)
+                }
+                builder.build()
             }
             ProPlanOption.WEEKLY -> {
                 val details = cachedSubsDetails ?: return false
@@ -207,8 +213,12 @@ class EntitlementManager(context: Context) : PurchasesUpdatedListener {
                 val details = detailsResult.productDetailsList
                     .firstOrNull { it.productId == BillingProducts.LIFETIME_PRODUCT_ID }
                 cachedLifetimeDetails = details
+                val lifetimeFormattedPrice = details?.oneTimePurchaseOfferDetailsList
+                    ?.firstOrNull()
+                    ?.formattedPrice
+                    ?: details?.oneTimePurchaseOfferDetails?.formattedPrice
                 _offerPrices.value = _offerPrices.value.copy(
-                    lifetimePrice = details?.oneTimePurchaseOfferDetails?.formattedPrice
+                    lifetimePrice = lifetimeFormattedPrice
                 )
             }
         }
